@@ -1,0 +1,11 @@
+{
+  "description": "Full access to Kokoro resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/kokoro.admin",
+  "stage": "ALPHA",
+  "title": "Kokoro Admin"
+}
