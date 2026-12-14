@@ -17,6 +17,6 @@
     "serviceusage.services.use"
   ],
   "name": "roles/mcptoolbox.serviceAgent",
-  "stage": "ALPHA",
+  "stage": "GA",
   "title": "MCP Toolbox Service Agent"
 }
